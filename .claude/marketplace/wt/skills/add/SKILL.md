@@ -9,6 +9,9 @@ disable-model-invocation: true
 The plugin hook `hooks/wt-guard.js` added the worktrees to the lock list. It added its result to the
 prompt as a `wt-guard:` line. It adds only worktrees that exist: `/wt:new` creates them.
 
+First read `../in/SKILL.md` from this skill's base directory. Its "Arguments" bullets, "Check the
+branch", "Rules" and "Report what to pull" apply here too.
+
 ## Arguments
 
 | Option                     | Worktree                                                    |
@@ -17,10 +20,6 @@ prompt as a `wt-guard:` line. It adds only worktrees that exist: `/wt:new` creat
 | `-b`, `--branch <branch>`  | on `__llm/<branch>`, in the cwd's repository only           |
 | `-r`, `--reply`            | each `wt-suggest:` item of your last reply                  |
 | `[<repo> <branch>, ...]`   | on `__llm/<branch>` in each `<repo>` (any checkout of it)   |
-
-- Add the `__llm/` prefix to `<branch>` if it does not have it.
-- A list starts the arguments and takes no option. Quote paths with spaces.
-- All other text is the task. Never take a worktree name or a path from it.
 
 ```
 /wt:add -b feat/x                                 ->  __llm/feat/x in the cwd's repository
@@ -32,17 +31,8 @@ prompt as a `wt-guard:` line. It adds only worktrees that exist: `/wt:new` creat
 
 1. Read the `wt-guard:` line. `no lock change` or `usage:`: tell the user the reason (a missing
    worktree: `/wt:new` creates it). Stop.
-2. The `wt-guard:` line shows each worktree as `<path> (<branch>)`. Never check out a branch.
-
-   | `<branch>`                                    | Do                                                       |
-   | --------------------------------------------- | -------------------------------------------------------- |
-   | fits `<path>`: `__llm/feat/x`, `__llm_feat_x` | Report the branch.                                       |
-   | other `__llm/...`                             | Report both names.                                       |
-   | detached HEAD                                 | Ask the user before you commit there.                    |
-   | not `__llm/`                                  | It is a worktree of the user. Ask before you edit there. |
-
+2. Check the branch of each new worktree (see "Check the branch" in `/wt:in`).
 3. Report what the option did, with its long name: `Added 2 worktrees from my last --reply.`
-4. Do the task in the locked worktrees. For one in another repository, use absolute paths and
-   `git -C <worktree>`. If there is no task, report the list and stop.
+4. Do the task in the locked worktrees. If there is no task, report the list and stop.
 
 Arguments: $ARGUMENTS

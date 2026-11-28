@@ -11,6 +11,9 @@ disable-model-invocation: true
 `/wt:in` replaces the list. `/wt:add` adds to it, `/wt:off -p <path>` removes one, `/wt:list` shows
 it. Only `/wt:new` creates worktrees.
 
+`/wt:new` and `/wt:add` also use this file: the bullets under "Arguments", "Check the branch",
+"Rules" and "Report what to pull".
+
 ## Arguments
 
 | Option                     | Worktree                                                       |
@@ -77,5 +80,17 @@ The `wt-guard:` line shows each worktree as `<path> (<branch>)`. Never check out
   named:   C:\repo.worktrees\testing_main\lua\explorer.lua
   edit:    C:/repo/.claude/worktrees/__llm_testing_main/lua/explorer.lua
   ```
+
+## Report what to pull
+
+With more than one locked worktree, end each turn that changed files with the worktrees that have
+new commits or files not committed. Show the path from the repository root, with
+`.claude/worktrees` as `…`, and the tip:
+
+```
+To pull:
+C:/work/api/…/__llm_feat_x  a1b2c3d add jwt
+C:/work/web/…/__llm_feat_x  e9d9ee8 login form  (3 files not committed)
+```
 
 Arguments: $ARGUMENTS

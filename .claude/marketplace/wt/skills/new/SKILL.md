@@ -10,6 +10,9 @@ disable-model-invocation: true
 locks to the next worktree the session enters. With a list, it locks to the listed paths, and
 denies writes until the `pending` ones exist.
 
+First read `../in/SKILL.md` from this skill's base directory. Its "Arguments" bullets, "Rules" and
+"Report what to pull" apply here too.
+
 ## Arguments
 
 | Option                     | Worktree to create                                                 |
@@ -19,10 +22,6 @@ denies writes until the `pending` ones exist.
 | `-r`, `--reply`            | each `wt-suggest:` item of your last reply                         |
 | `[<repo> <branch>, ...]`   | on `__llm/<branch>` in each `<repo>` (any checkout of it)          |
 | none                       | ask the user for an option, and stop                               |
-
-- Add the `__llm/` prefix to `<branch>` if it does not have it.
-- A list starts the arguments and takes no option. Quote a path with spaces.
-- All other text is the task. Never take a branch name from it.
 
 ```
 /wt:new -b feat/wt add pull   ->  __llm/feat/wt, task "add pull"
@@ -63,21 +62,5 @@ If `<path>` exists, or the branch is checked out in another worktree, stop and a
 4. Report what the option did, with its long name: `Created __llm/feat/wt from feat/wt with
    --auto.`
 5. Do the task. If there is no task, report the branches and paths and stop.
-
-## Rules
-
-- Stay in the locked worktrees. Do not call `ExitWorktree`.
-- Do not work around a denial. If the task needs another worktree, show it on its own line
-  `wt-suggest: <repo> <branch>` (absolute `<repo>`). Ask the user to send `/wt:add -r` if it
-  exists, or `/wt:new -r` to create it. For another directory, ask for `/wt:out` or `/wt:off`.
-- Map paths. If the user names a file in another worktree of a locked repository, edit the same
-  relative path in the locked worktree. Do not map if the user asks for the other worktree, after
-  `/wt:out`, or after `/wt:off`.
-
-  ```
-  locked:  C:/repo/.claude/worktrees/__llm_testing_main
-  named:   C:\repo.worktrees\testing_main\lua\explorer.lua
-  edit:    C:/repo/.claude/worktrees/__llm_testing_main/lua/explorer.lua
-  ```
 
 Arguments: $ARGUMENTS
