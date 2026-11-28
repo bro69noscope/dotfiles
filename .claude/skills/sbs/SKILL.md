@@ -45,6 +45,22 @@ user who does not know the constructs in it.
 Get sample output from a real run when the code is safe to run (use the scratchpad). If you cannot
 run it, trace it by hand and say that the values are traced.
 
+## Pacing
+
+Before you write the steps, estimate their total length. If it is more than one screen (about 50
+lines of terminal output), give only the numbered list of step titles and ask: "All steps at once,
+or one by one?" Then stop and wait.
+
+One by one:
+
+- Give one step per turn. End it with a one-line takeaway that the user can accept or reject, and
+  the question "Is this correct for you, or which part is not clear?". Then stop.
+- The user confirms: give the next step.
+- The user restates the step wrong, or asks a question: answer inside the current step, with the
+  same example values. Then do the check again.
+- The user says "skip" or names a different step: go to that step.
+- After the last step, give the end section (step 3 above) without a check.
+
 ## Output format
 
 ````
