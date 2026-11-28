@@ -1,0 +1,10 @@
+{
+  "files": [
+    ".obsidian/hotkeys.json",
+    ".obsidian.vimrc"
+  ],
+  "vaultOnly": [
+    ".obsidian/plugins/yazi-explorer/local.json",
+    ".obsidian/plugins/yazi-explorer/text-index.json"
+  ]
+}
