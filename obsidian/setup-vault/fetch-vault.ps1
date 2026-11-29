@@ -8,7 +8,8 @@ $ErrorActionPreference = 'Stop'
 
 . (Join-Path $PSScriptRoot 'shared.ps1')
 
-$Enabled = Get-Content (Join-Path $Obsidian 'community-plugins.json') | ConvertFrom-Json
+$EnabledFile = Join-Path $Obsidian 'community-plugins.json'
+$Enabled = (Test-Path $EnabledFile) ? (Get-Content $EnabledFile | ConvertFrom-Json) : @()
 
 . (Join-Path $PSScriptRoot 'dotfiles-init.ps1') -Repo $Repo -Branch $Branch
 
