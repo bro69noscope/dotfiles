@@ -20,14 +20,14 @@ ActivateImageGlass() {
 
 ActivateLosslessCut() {
   idMethod := () => WinExist("ahk_exe LosslessCut.exe")
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "LosslessCut.lnk")
+  return ActivateOrRun(idMethod, StartMenuRoaming "LosslessCut.lnk")
 }
 
 ActivateStreamDeck(activate := true) {
   idMethod := () => WinExist("ahk_exe StreamDeck.exe")
   opts := { activate: activate }
   return ActivateOrRun(idMethod,
-    StartMenuPathProgramData "Elgato\Stream Deck\Stream Deck.lnk",
+    StartMenuProgramData "Elgato\Stream Deck\Stream Deck.lnk",
     opts)
 }
 
@@ -39,7 +39,7 @@ ActivateOsu() {
 ActivateTobiiGhost(activate := true) {
   idMethod := () => WinExist("ahk_exe TobiiGhost.exe")
   opts := { onFound: EnsureFullscreen, activate: activate }
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "Tobii\Tobii Ghost.lnk", opts)
+  return ActivateOrRun(idMethod, StartMenuRoaming "Tobii\Tobii Ghost.lnk", opts)
 }
 
 ActivateMailClient() {
@@ -50,20 +50,20 @@ ActivateMailClient() {
 
 ActivateSteam() {
   idMethod := () => WinExist("ahk_exe steamwebhelper.exe")
-  return ActivateOrRun(idMethod, StartMenuPathProgramData "Steam\Steam.lnk")
+  return ActivateOrRun(idMethod, StartMenuProgramData "Steam\Steam.lnk")
 }
 
 ActivateAgeOfEmpires2() {
   idMethod := () => WinExist("ahk_exe AoE2DE_s.exe")
   return ActivateOrRun(idMethod,
-    StartMenuPathRoaming "Steam\Age of Empires II Definitive Edition.url"
+    StartMenuRoaming "Steam\Age of Empires II Definitive Edition.url"
   )
 }
 
 ActivateBraveBrowser(activate := true) {
   idMethod := () => WinExist("ahk_exe brave.exe")
   opts := { activate: activate }
-  return ActivateOrRun(idMethod, StartMenuPathProgramData "Brave.lnk", opts)
+  return ActivateOrRun(idMethod, StartMenuProgramData "Brave.lnk", opts)
 }
 
 ActivateOpera(activate := true) {
@@ -74,7 +74,7 @@ ActivateOpera(activate := true) {
 
 ActivateBitwarden() {
   idMethod := () => WinExist("ahk_exe Bitwarden.exe")
-  return ActivateOrRun(idMethod, StartMenuPathProgramData "Bitwarden.lnk")
+  return ActivateOrRun(idMethod, StartMenuProgramData "Bitwarden.lnk")
 }
 
 ActivateSpotify(activate := true) {
@@ -115,28 +115,28 @@ ActivateNotepad() {
 ActivateOneNote() {
   ; class skips transient window
   idMethod := () => WinExist("ahk_exe ONENOTE.EXE ahk_class Framework::CFrame")
-  return ActivateOrRun(idMethod, StartMenuPathProgramData "OneNote.lnk")
+  return ActivateOrRun(idMethod, StartMenuProgramData "OneNote.lnk")
 }
 
 ActivateKovaaks() {
   idMethod := () => WinExist("ahk_exe FPSAimTrainer-Win64-Shipping.exe")
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "Steam\KovaaK 2.0.url")
+  return ActivateOrRun(idMethod, StartMenuRoaming "Steam\KovaaK 2.0.url")
 }
 
 ActivateDeadlock() {
   idMethod := () => WinExist("ahk_exe deadlock.exe")
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "Steam\Deadlock.url")
+  return ActivateOrRun(idMethod, StartMenuRoaming "Steam\Deadlock.url")
 }
 
 ActivateDiscord(activate := true) {
   idMethod := () => WinExist("ahk_exe Discord.exe")
   opts := { activate: activate }
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "Discord Inc\Discord.lnk", opts)
+  return ActivateOrRun(idMethod, StartMenuRoaming "Discord Inc\Discord.lnk", opts)
 }
 
 ActivateDota2() {
   idMethod := () => WinExist("ahk_exe dota2.exe")
-  return ActivateOrRun(idMethod, StartMenuPathRoaming "Steam\Dota 2.url")
+  return ActivateOrRun(idMethod, StartMenuRoaming "Steam\Dota 2.url")
 }
 
 ActivateCalculator() {
@@ -163,7 +163,7 @@ ActivateGitBash() {
 
 ActivateVlc() {
   idMethod := () => WinExist("ahk_exe vlc.exe")
-  return ActivateOrRun(idMethod, StartMenuPathScoopApps "VLC media player.lnk")
+  return ActivateOrRun(idMethod, StartMenuScoopApps "VLC media player.lnk")
 }
 
 ; Auto-Duck owns a hidden "GDI+ Window (Auto-Duck.exe)" helper even when its real window
@@ -209,7 +209,7 @@ ActivateStreamerBot(portableVersion := "", activate := true) {
 ActivateZoom() {
   idMethod := () => WinExist(DetectHiddenWindows(true), "ahk_exe Zoom.exe")
   opts := { onFound: (hwnd) => WinShow(hwnd) }
-  return ActivateOrRun(idMethod, StartMenuPathProgramData "Zoom\Zoom Workplace.lnk",
+  return ActivateOrRun(idMethod, StartMenuProgramData "Zoom\Zoom Workplace.lnk",
     opts)
 }
 

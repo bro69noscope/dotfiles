@@ -2,16 +2,12 @@
 
 SplitPath(A_LineFile, , &ConfigDirName)
 
-StartMenuPathProgramData :=
-  "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\"
+StartMenuProgramData := A_ProgramsCommon "\"
+StartMenuRoaming := A_Programs "\"
+StartMenuScoopApps := A_Programs "\Scoop Apps\"
 
-StartMenuPathRoaming :=
-  "C:\Users\ville\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\"
-
-StartMenuPathScoopApps :=
-  "C:\Users\ville\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Scoop Apps\"
-
-ScoopShims := "C:\Users\ville\scoop\shims\"
-ScoopApps := "C:\Users\ville\scoop\apps\"
+ScoopRoot := EnvGet("SCOOP") || EnvGet("USERPROFILE") "\scoop"
+ScoopShims := ScoopRoot "\shims\"
+ScoopApps := ScoopRoot "\apps\"
 
 SharedPathsFile := FindUp(ConfigDirName, "windows\shared\paths\paths.ini")
