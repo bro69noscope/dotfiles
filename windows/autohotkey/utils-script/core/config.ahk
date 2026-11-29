@@ -28,25 +28,36 @@ FindUp(startDir, relPath) {
   }
 }
 
-; Returns the non-empty, non-comment (#) lines of the first <relPath> found above this dir
-ReadConfigLines(relPath) {
-  lines := []
-  file := FindUp(ConfigDirName, relPath)
-  if (file = "")
-    return lines
+ReadIniSection(file, section) {
+  pairs := []
+  try text := IniRead(file, section)
+  catch
+    return pairs
 
-  Loop Read file {
-    line := Trim(A_LoopReadLine)
-    if (line != "" && SubStr(line, 1, 1) != "#")
-      lines.Push(line)
+  for line in StrSplit(text, "`n", "`r") {
+    kv := StrSplit(line, "=", " `t", 2)
+    if (kv.Length = 2)
+      pairs.Push(kv)
   }
-  return lines
+  return pairs
 }
 
-WezTermPaths := ReadConfigLines("shared\wezterm\wezterm-paths.txt")
+SharedPathsFile := FindUp(ConfigDirName, "windows\shared\paths\paths.ini")
+
+SharedPath(key) {
+  return StrReplace(IniRead(SharedPathsFile, "paths", key), "/", "\")
+}
+
+SharedPaths(section) {
+  paths := []
+  for kv in ReadIniSection(SharedPathsFile, section)
+    paths.Push(StrReplace(kv[2], "/", "\"))
+  return paths
+}
+
+WezTermPaths := SharedPaths("wezterm_gui")
 
 WezTermTitles := Map()
-for line in ReadConfigLines("wezterm\wezterm-instance-titles.txt") {
-  kv := StrSplit(line, "=", " `t", 2)
+for kv in ReadIniSection(FindUp(ConfigDirName, "wezterm\wezterm-instance-titles.ini"),
+  "titles")
   WezTermTitles[kv[1]] := kv[2]
-}
