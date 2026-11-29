@@ -1,5 +1,5 @@
 #Include ..\windows\window-helpers.ahk
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 #Include ..\windows\chrome-windows.ahk
 #Include nvim-scratch\scratch.ahk
 #Include special-launchers.ahk

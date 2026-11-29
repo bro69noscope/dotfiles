@@ -1,4 +1,4 @@
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 #Include leader-hotkeys.ahk
 LeaderKeyActive := false
 LeaderKeyBuffer := ""

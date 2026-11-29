@@ -1,7 +1,7 @@
 #Include ..\apps\app-launchers.ahk
 #Include ..\ui\delayed-tooltip.ahk
 #Include ..\core\logger.ahk
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 
 GroupedAppsLogFile := "logs\grouped-apps-manager.log"
 TrimLogFile(GroupedAppsLogFile, 200000)

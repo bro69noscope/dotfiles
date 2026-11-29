@@ -1,5 +1,5 @@
 ; Helpers for the launchers in special-launchers.ahk
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 
 ; First path in WezTermPaths that exists, or "" if there is none
 FindWezTermPath() {

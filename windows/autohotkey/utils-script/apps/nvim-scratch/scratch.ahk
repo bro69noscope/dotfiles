@@ -1,4 +1,4 @@
-#Include ..\..\core\config.ahk
+#Include ..\..\config\config.ahk
 
 NvimCfgEnvVar := "NVIM_CONFIG_PATH"
 

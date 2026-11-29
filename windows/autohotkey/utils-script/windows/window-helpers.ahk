@@ -1,6 +1,6 @@
 #Include ..\core\persistence.ahk
 #Include ..\streaming-ahk\window-helpers.ahk
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 
 
 ActivateOrCreateWindow(&windowID, runCommand, exeName, urls := "", profile := "",

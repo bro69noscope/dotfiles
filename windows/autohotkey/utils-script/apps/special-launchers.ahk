@@ -1,6 +1,6 @@
 ; Launchers with their own activate or launch flow, not the generic ActivateOrRun
 #Include ..\windows\window-helpers.ahk
-#Include ..\core\config.ahk
+#Include ..\config\config.ahk
 #Include special-helpers.ahk
 
 ActivateAlacritty() {
