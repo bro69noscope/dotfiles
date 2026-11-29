@@ -874,12 +874,12 @@ combos {
   #endif
 
   // C2R6 + C2R6
-  combo_caps_lock_mirrored {
-    timeout-ms = <COMBO_FIRING_DECAY>;
-    key-positions = <POS_LH_C2R6 POS_RH_C2R6>;
-    bindings = <&kp CAPSLOCK>;
-    layers = <0 1 2 3 4>;
-  };
+  /* combo_caps_lock_mirrored { */
+  /*   timeout-ms = <COMBO_FIRING_DECAY>; */
+  /*   key-positions = <POS_LH_C2R6 POS_RH_C2R6>; */
+  /*   bindings = <&kp CAPSLOCK>; */
+  /*   layers = <0 1 2 3 4>; */
+  /* }; */
 
   /* #ifdef LAYER_Typing */
   /* combo_typing_layer_toggle { */
@@ -3392,6 +3392,7 @@ behaviors {
       , <&macro_release &sticky_layer_quickrel MACRO_PLACEHOLDER>
       ;
   };
+
   sticky_layer_quickrel: sticky_layer_quick_release {
     compatible = "zmk,behavior-sticky-key";
     #binding-cells = <1>;
@@ -3399,6 +3400,15 @@ behaviors {
     release-after-ms = <STICKY_1SHOT_DECAY>;
     quick-release;
     ignore-modifiers;
+  };
+
+  // necessary for caps_word to prompt a return to base layer from sticky layer
+  caps_word_layer0: caps_word_layer0 {
+    compatible = "zmk,behavior-macro";
+    wait-ms = <0>;
+    tap-ms = <0>;
+    #binding-cells = <0>;
+    bindings = <&caps_word &to 0>;
   };
   //
   // Bro's overhaul: END
