@@ -66,6 +66,12 @@ ActivateBraveBrowser(activate := true) {
   return ActivateOrRun(idMethod, StartMenuPathProgramData "Brave.lnk", opts)
 }
 
+ActivateOpera(activate := true) {
+  idMethod := () => WinExist("ahk_exe opera.exe")
+  opts := { activate: activate }
+  return ActivateOrRun(idMethod, StartMenuPathRoaming "Opera Browser.lnk", opts)
+}
+
 ActivateBitwarden() {
   idMethod := () => WinExist("ahk_exe Bitwarden.exe")
   return ActivateOrRun(idMethod, StartMenuPathProgramData "Bitwarden.lnk")
