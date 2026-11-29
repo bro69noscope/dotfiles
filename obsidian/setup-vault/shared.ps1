@@ -16,3 +16,11 @@ if (-not (Test-Path $Obsidian -PathType Container)) {
 $PluginRel = '.obsidian/plugins'
 
 $LocalPath = Join-Path $PSScriptRoot 'local-plugins.json'
+
+function Get-ItemFiles([string]$Path) {
+  if (Test-Path $Path -PathType Leaf) {
+    Get-Item $Path
+  } else {
+    Get-ChildItem $Path -Recurse -File
+  }
+}

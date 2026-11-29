@@ -4,7 +4,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-. (Join-Path $PSScriptRoot 'paths.ps1')
+. (Join-Path $PSScriptRoot 'shared.ps1')
 
 if (-not $Dotfiles) {
   $Dotfiles = [Environment]::GetEnvironmentVariable($DotfilesVar)
@@ -41,7 +41,7 @@ foreach ($Item in $Items) {
 
   $Keep = @{}
 
-  Get-ChildItem $Src -Recurse -File | ForEach-Object {
+  Get-ItemFiles $Src | ForEach-Object {
     $Rel = [IO.Path]::GetRelativePath($Vault, $_.FullName) -replace '\\', '/'
     if ($Rel -in $VaultOnly) {
       return
@@ -58,7 +58,7 @@ foreach ($Item in $Items) {
     continue
   }
 
-  Get-ChildItem $Dst -Recurse -File | ForEach-Object {
+  Get-ItemFiles $Dst | ForEach-Object {
     $Rel = [IO.Path]::GetRelativePath($Config, $_.FullName) -replace '\\', '/'
     if (-not $Keep[$Rel]) {
       Remove-Item $_.FullName

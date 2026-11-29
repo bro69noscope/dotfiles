@@ -6,7 +6,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-. (Join-Path $PSScriptRoot 'paths.ps1')
+. (Join-Path $PSScriptRoot 'shared.ps1')
 
 $Enabled = Get-Content (Join-Path $Obsidian 'community-plugins.json') | ConvertFrom-Json
 
@@ -34,7 +34,7 @@ try {
       Write-Warning "Plugin $Id not enabled in Obsidian: enable it in Settings > Community plugins"
     }
 
-    Get-ChildItem $Src -Recurse -File | ForEach-Object {
+    Get-ItemFiles $Src | ForEach-Object {
       $Rel = [IO.Path]::GetRelativePath($Config, $_.FullName) -replace '\\', '/'
       $Out = Join-Path $Vault $Rel
       if (-not $Force -and (Test-Path $Out)) {
