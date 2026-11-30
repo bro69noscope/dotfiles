@@ -1,10 +1,32 @@
 {
   "yazi-explorer:open": [
     {
-      "modifiers": [
-        "Alt"
-      ],
+      "modifiers": ["Alt"],
       "key": "E"
+    }
+  ],
+  "yazi-explorer:open-frecency": [
+    {
+      "modifiers": ["Alt"],
+      "key": "Z"
+    }
+  ],
+  "yazi-explorer:search-file": [
+    {
+      "modifiers": ["Alt"],
+      "key": "F"
+    }
+  ],
+  "yazi-explorer:search-dir": [
+    {
+      "modifiers": ["Alt"],
+      "key": "D"
+    }
+  ],
+  "yazi-explorer:search-text": [
+    {
+      "modifiers": ["Alt"],
+      "key": "T"
     }
   ]
 }
