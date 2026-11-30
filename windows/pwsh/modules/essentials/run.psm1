@@ -3,7 +3,7 @@ function vir {
   nvim -u "$env:NVIM_CONFIG_PATH\repro.lua" @args
 }
 
-# follow checked out worktrees to their root directories
+# `<a-q>` quits and changes dir, `q` only quits (see lazygit-config.yml)
 function lg {
   $env:LAZYGIT_NEW_DIR_FILE = "$env:USERPROFILE\.lazygit\newdir"
   lazygit @args
