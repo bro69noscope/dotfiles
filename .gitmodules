@@ -10,3 +10,6 @@
 [submodule "games/aoe2/aoe2-better-minimap-colors"]
 	path = games/aoe2/aoe2-better-minimap-colors
 	url = git@github.com:bro69noscope/aoe2-better-minimap-colors.git
+[submodule "gitalias"]
+	path = git/gitalias
+	url = git@github.com:GitAlias/gitalias.git
