@@ -1,5 +1,6 @@
 param(
-  [string]$Dotfiles
+  [string]$Dotfiles,
+  [switch]$Force
 )
 
 $ErrorActionPreference = 'Stop'
@@ -31,6 +32,9 @@ $Plugins = Get-ChildItem (Join-Path $Vault $PluginRel) -Directory -Name |
   Where-Object { $_ -notin $Local }
 
 $Items = @($Shared.files) + ($Plugins | ForEach-Object { "$PluginRel/$_" })
+
+$ConfigRel = $ConfigSegments -join '/'
+Assert-Committed $Dotfiles ($Items | ForEach-Object { "$ConfigRel/$_" }) -Force:$Force
 
 foreach ($Item in $Items) {
   $Src = Join-Path $Vault $Item
@@ -66,4 +70,4 @@ foreach ($Item in $Items) {
   }
 }
 
-git -C $Dotfiles status --short -- ($ConfigSegments -join '/')
+git -C $Dotfiles status --short -- $ConfigRel

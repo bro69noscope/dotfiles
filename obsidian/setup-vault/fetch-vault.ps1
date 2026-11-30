@@ -22,6 +22,8 @@ try {
   $Plugins = Get-ChildItem (Join-Path $Config $PluginRel) -Directory -Name
   $Items = @($Shared.files) + ($Plugins | ForEach-Object { "$PluginRel/$_" })
 
+  Assert-Committed $Vault $Items -Force:$Force
+
   foreach ($Item in $Items) {
     $Src = Join-Path $Config $Item
     if (-not (Test-Path $Src)) {
@@ -38,13 +40,14 @@ try {
     Get-ItemFiles $Src | ForEach-Object {
       $Rel = [IO.Path]::GetRelativePath($Config, $_.FullName) -replace '\\', '/'
       $Out = Join-Path $Vault $Rel
-      if (-not $Force -and (Test-Path $Out)) {
+      $Exists = Test-Path $Out
+      if ($Exists -and (Get-FileHash $Out).Hash -eq (Get-FileHash $_.FullName).Hash) {
         return
       }
 
       New-Item -ItemType Directory -Force (Split-Path $Out) | Out-Null
       Copy-Item $_.FullName $Out
-      Write-Host "added $Rel"
+      Write-Host "$($Exists ? 'updated' : 'added') $Rel"
     }
   }
 } finally {
