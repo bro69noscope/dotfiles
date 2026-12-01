@@ -40,8 +40,8 @@ to this skill, not part of the question. In the reply, list the sets deleted and
 Write it where the user's nvim runs, not where Claude happens to be working. Claude cannot see
 nvim's cwd, so use the main checkout: the first entry of `git worktree list --porcelain`, run from
 the primary working directory. This holds even when the session is isolated in a linked worktree
-(for example `.claude/worktrees/<name>`), so never write the file into the worktree. If the prompt
-names another directory, or the user says nvim runs elsewhere, use that instead.
+(for example `.claude/worktrees/<name>`). If the prompt names another directory, or the user says
+nvim runs elsewhere, use that instead.
 
 If the location is ambiguous, ask before writing instead of guessing. Ambiguous means, for
 example: the annotated file lives in a different repo or checkout than the main one (such as
@@ -50,9 +50,22 @@ or the user has mentioned running nvim from somewhere else earlier in the conver
 AskUserQuestion with the candidate directories as options. When the answer is clear from the
 prompt, do not ask.
 
-`file` paths are relative to that directory. A file inside a linked worktree is therefore written
-as `.claude/worktrees/<name>/lua/...`, and `line` comes from reading that actual file. If the
-annotated file exists in both main and a worktree, annotate the one the prompt names.
+`file` paths are relative to that directory, and `line` comes from reading that actual file. A
+file inside a Claude worktree is never annotated there (see below).
+
+### Never use a Claude worktree
+
+A Claude worktree is any directory at or below a `.claude/worktrees/` directory. Never write the
+notes file inside one, and never write a `file` path that resolves inside one. This applies to
+every source of the path: the main checkout lookup, a directory the prompt names, an earlier
+answer, and the location of the annotated files.
+
+When a run would do either, write nothing. Ask the user with AskUserQuestion in which directory to
+write the notes. Say which path pointed into a Claude worktree. Offer the main checkout as an
+option when it is not itself inside one. Then use the answer as the notes directory, and annotate
+the copy of each file in that directory, reading `line` from that copy. If the answer also points
+into a Claude worktree, or a file to annotate does not exist under it, ask again. Do not fall back
+to the worktree path.
 
 ## Template
 
