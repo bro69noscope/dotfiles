@@ -1,32 +1,50 @@
 {
   "yazi-explorer:open": [
     {
-      "modifiers": ["Alt"],
+      "modifiers": [
+        "Alt"
+      ],
       "key": "E"
     }
   ],
   "yazi-explorer:open-frecency": [
     {
-      "modifiers": ["Alt"],
+      "modifiers": [
+        "Alt"
+      ],
       "key": "Z"
     }
   ],
   "yazi-explorer:search-file": [
     {
-      "modifiers": ["Alt"],
+      "modifiers": [
+        "Alt"
+      ],
       "key": "F"
     }
   ],
   "yazi-explorer:search-dir": [
     {
-      "modifiers": ["Alt"],
+      "modifiers": [
+        "Alt"
+      ],
       "key": "D"
     }
   ],
   "yazi-explorer:search-text": [
     {
-      "modifiers": ["Alt"],
+      "modifiers": [
+        "Alt"
+      ],
       "key": "T"
+    }
+  ],
+  "obsidian-shellcommands:shell-command-ycuugor4hv": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "O"
     }
   ]
 }
