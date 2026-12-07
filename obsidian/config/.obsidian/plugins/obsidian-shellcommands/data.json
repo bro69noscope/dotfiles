@@ -74,7 +74,7 @@
     },
     {
       "id": "p3wz8rn5tj",
-      "name": "obsidian",
+      "name": "obsifiles",
       "description": "Obsidian folder in the dotfiles repo.",
       "default_value": {
         "type": "value",
@@ -87,7 +87,7 @@
       "description": "Windows scripts folder for Obsidian.",
       "default_value": {
         "type": "value",
-        "value": "{{_obsidian}}\\scripts\\windows"
+        "value": "{{_obsifiles}}\\scripts\\windows"
       }
     }
   ],
