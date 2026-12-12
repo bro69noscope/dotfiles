@@ -31,6 +31,9 @@ gui:
   nerdFontsVersion: "3"
   border: "rounded"
 
+refresher:
+  fetchInterval: 0
+
 git:
   diffRenderers:
     - colorArg: always
