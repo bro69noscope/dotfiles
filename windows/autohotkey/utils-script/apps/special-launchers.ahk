@@ -11,15 +11,17 @@ ActivateAlacritty() {
   if hwnd
     return FocusWindow(hwnd)
 
-  Run(ScoopApps "alacritty\current\alacritty.exe")
-  prevHwnd := WinExist("A")
-  if !ActivateWhenReady(idMethod, { timeout: 3000, isLaunch: true })
-    return false
+  return LaunchAndFocusTwice(idMethod, ScoopApps "alacritty\current\alacritty.exe")
+}
 
-  ; needs to be focused twice at launch to fix the terminal cursor appearance
-  h := idMethod()
-  WinActivate(prevHwnd)
-  return FocusWindow(h)
+ActivateDota2() {
+  idMethod := () => WinExist("ahk_exe dota2.exe")
+
+  hwnd := idMethod()
+  if hwnd
+    return FocusWindow(hwnd)
+
+  return LaunchAndFocusTwice(idMethod, StartMenuRoaming "Steam\Dota 2.url", 30000)
 }
 
 ActivatePyCharm() {

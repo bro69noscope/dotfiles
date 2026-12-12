@@ -1,5 +1,6 @@
 ; Helpers for the launchers in special-launchers.ahk
 #Include ..\config\config.ahk
+#Include ..\windows\window-helpers.ahk
 
 ; First path in WezTermPaths that exists, or "" if there is none
 FindWezTermPath() {
@@ -16,6 +17,18 @@ WezTermPathsList() {
   for line in WezTermPaths
     pretty .= "∙ " line "`n"
   return pretty
+}
+
+; Some app window need to be focused twice at launch (fixes various issues)
+LaunchAndFocusTwice(idMethod, runCommand, timeout := 3000) {
+  Run(runCommand)
+  prevHwnd := WinExist("A")
+  if !ActivateWhenReady(idMethod, { timeout: timeout, isLaunch: true })
+    return false
+
+  hwnd := idMethod()
+  WinActivate(prevHwnd)
+  return FocusWindow(hwnd)
 }
 
 onWezTermTertiaryStart(hwnd := 0) {

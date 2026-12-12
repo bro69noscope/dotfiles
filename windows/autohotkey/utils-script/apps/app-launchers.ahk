@@ -134,11 +134,6 @@ ActivateDiscord(activate := true) {
   return ActivateOrRun(idMethod, StartMenuRoaming "Discord Inc\Discord.lnk", opts)
 }
 
-ActivateDota2() {
-  idMethod := () => WinExist("ahk_exe dota2.exe")
-  return ActivateOrRun(idMethod, StartMenuRoaming "Steam\Dota 2.url")
-}
-
 ActivateCalculator() {
   idMethod := () => WinExist("Calculator ahk_exe ApplicationFrameHost.exe")
   return ActivateOrRun(idMethod, "calculator:")
