@@ -3,10 +3,10 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "",
+  "uuid": "d52cbd2d-7cf3-4831-aa98-bb221c5d918d",
   "parent_uuid": "c2f345a8-70c4-434f-99c7-ae07dba5ddbc",
   "unlisted": false,
-  "date": 1795540337,
+  "date": 1796405254,
   "creator": "avario",
   "title": "Glorious Enthium v15a overhaul: aoe2/deadlock/dota2 gaming - no symbol test",
   "notes": "Overhaul of Sunaku's Keymap v52 for the \"Glorious Engrammer\" 🧑‍🚀🚀✨\n- Intro & setup: https://github.com/sunaku/glove80-keymaps/tree/v52/#readme\n- Release notes: https://github.com/sunaku/glove80-keymaps/releases/tag/v52\n- Printable map: https://github.com/sunaku/glove80-keymaps/raw/v52/README/all-layer-diagrams.pdf\n- Documentation: https://sunaku.github.io/moergo-glove80-keyboard.html#layers\n- Discord forum: #glorious-engrammer channel in https://www.moergo.com/discord",
@@ -8598,23 +8598,23 @@
         "value": "&kp",
         "params": [
           {
+            "value": "DOT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "DOT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
             "value": "V"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
           }
         ]
       },
@@ -9340,7 +9340,12 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LCTRL"
+          }
+        ]
       },
       {
         "value": "&none"
@@ -9422,20 +9427,10 @@
         "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "A"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "S"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&none"
