@@ -11,7 +11,7 @@ ActivateOrCreateWindow(&windowID, runCommand, exeName, urls := "", profile := ""
     VerifyWindowIDs()
     if WinExist("ahk_id " windowID) {
       if activate
-        FocusWindow(windowID, mousePercent)
+        FocusWindow(windowID, , mousePercent)
       return true
     }
   }

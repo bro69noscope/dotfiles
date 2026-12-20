@@ -226,9 +226,11 @@ ActivateNeovide() {
 }
 
 QuickSetup(mode := "simple") {
+  noFocus := { activate: false }
+
   if mode = "simple" {
     ActivateTobiiGhost(activate := false)
-    ActivateObsProduction(moveChat := false, activate := false)
+    ActivateObsProduction(moveChat := false, noFocus)
     ActivateAutoDuck(activate := false)
     ActivateBraveBrowser(activate := false)
     ActivateDiscord(activate := false)
@@ -245,10 +247,10 @@ QuickSetup(mode := "simple") {
     ActivateWezTermTertiary(activate := false)
     ActivateStreamerBot(portableVersion := "production", activate := false)
     ActivateStreamerBot(portableVersion := "ftp", activate := false)
-    ActivateStreamFeedApp("left", activate := false)
-    ActivateObsProduction(moveChat := false, activate := false)
-    ActivateObsPortable(profile := "ftp", moveChat := false, activate := false)
-    ActivateObsPortable(profile := "vcam", moveChat := false, activate := false)
+    ActivateStreamFeedApp("left", noFocus)
+    ActivateObsProduction(moveChat := false, noFocus)
+    ActivateObsPortable(profile := "ftp", moveChat := false, noFocus)
+    ActivateObsPortable(profile := "vcam", moveChat := false, noFocus)
     ActivateBrowser1Window(activate := false)
     ActivateBrowser2Window(activate := false)
     ActivateBrowser3Window(activate := false)
