@@ -161,12 +161,10 @@ ActivateVlc() {
   return ActivateOrRun(idMethod, StartMenuScoopApps "VLC media player.lnk")
 }
 
-; Auto-Duck owns a hidden "GDI+ Window (Auto-Duck.exe)" helper even when its real window
-; is absent
 FindAutoDuckWindow() {
   DetectHiddenWindows(true)
   for hwnd in WinGetList("ahk_exe Auto-Duck.exe") {
-    if !InStr(WinGetTitle(hwnd), "GDI+ Window")
+    if InStr(WinGetTitle(hwnd), "Auto-Duck") = 1
       return hwnd
   }
   return 0
