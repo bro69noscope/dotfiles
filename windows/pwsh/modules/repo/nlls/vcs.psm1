@@ -1,19 +1,23 @@
 # streamdeck locations
-function aoed {
-  Set-Location "$env:STREAMDECK_CFG_PATH\08F1CB5E-CA39-47F0-9924-8D181F508A8C.sdProfile\"
+function deckdota {
+  Set-Location "$env:STREAMDECK_CFG_PATH\580BB5D9-A3F7-4CBE-A2F9-D40418D5D43A.sdProfile"
 }
 
-function ftpd {
-  Set-Location "$env:STREAMDECK_CFG_PATH\E6C31B42-9341-4D54-9C06-A5227FE9199C.sdProfile\"
+function deckaoe {
+  Set-Location "$env:STREAMDECK_CFG_PATH\08F1CB5E-CA39-47F0-9924-8D181F508A8C.sdProfile"
+}
+
+function deckftp {
+  Set-Location "$env:STREAMDECK_CFG_PATH\E6C31B42-9341-4D54-9C06-A5227FE9199C.sdProfile"
 }
 
 # streamerbot locations
-function strp {
+function sbotp {
   Set-Location `
     "$env:MYFILES_PATH\streaming-programs\streamerbot-portable-production\Streamer.bot\data"
 }
 
-function strf {
+function sbotf {
   Set-Location `
     "$env:MYFILES_PATH\streaming-programs\streamerbot-portable-ftp\Streamer.bot\data"
 }
@@ -25,6 +29,10 @@ function obsp {
 
 function obsf {
   Set-Location "$env:OBS_STUDIO_FTP_CFG_PATH"
+}
+
+function obsv {
+  Set-Location "$env:OBS_STUDIO_VCAM_CFG_PATH"
 }
 
 # vcs repository locations

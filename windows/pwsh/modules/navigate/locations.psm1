@@ -1,6 +1,6 @@
 ## Location functions
-function csh {
-  Set-Location "$env:BRO_NLLS_REPO_PATH\external\streamerbot\version-control\vcdata\common\csharp"
+function vaults {
+  Set-Location "$env:USERPROFILE\myfiles\git-repos\obsidian-vaults\streaming"
 }
 
 function alerts {
@@ -17,6 +17,10 @@ function dl {
 
 function ahk {
   Set-Location "$env:DOTFILES_PATH\windows\autohotkey"
+}
+
+function ahku {
+  Set-Location "$env:DOTFILES_PATH\windows\autohotkey\utils-script"
 }
 
 function vidata {
@@ -41,10 +45,6 @@ function dot {
 
 function my {
   Set-Location "$HOME\myfiles"
-}
-
-function sce {
-  Set-Location "$env:APPDATA\obs-studio\basic\scenes"
 }
 
 function deck {
