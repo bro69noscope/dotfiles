@@ -8,10 +8,8 @@ Write-Host ("`n" * $consoleHeight)
 
 ## Environment variables
 # Registry-set vars are documented in windows\env\registry-env-vars.ps1
-# $PSScriptRoot is the symlink location here, so the dotfiles path is spelled out.
-# Files load in name order: streaming.ps1 needs paths.ps1.
-Get-ChildItem "$HOME\myfiles\dotfiles\windows\pwsh\env\vars\*.ps1" |
-  Sort-Object Name | ForEach-Object { . $_.FullName }
+Get-ChildItem "$HOME\myfiles\dotfiles\windows\pwsh\env\vars" -Filter *.ps1 -Recurse |
+  Sort-Object FullName | ForEach-Object { . $_.FullName }
 
 ## Modules
 Import-Module Terminal-Icons
