@@ -3,10 +3,10 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "3e44a6a3-f729-4b00-9a72-aaa28c44354a",
-  "parent_uuid": "1aea8667-df27-4f0f-b1b3-3722d0cc15f4",
+  "uuid": "2c231940-5e0e-4ba4-8d84-a9b7947b2ff1",
+  "parent_uuid": "2c231940-5e0e-4ba4-8d84-a9b7947b2ff1",
   "unlisted": false,
-  "date": 1798208585,
+  "date": 1796405254,
   "creator": "avario",
   "title": "Glorious Enthium v15a overhaul: aoe2/deadlock/dota2 gaming - no symbol test",
   "notes": "Overhaul of Sunaku's Keymap v52 for the \"Glorious Engrammer\" 🧑‍🚀🚀✨\n- Intro & setup: https://github.com/sunaku/glove80-keymaps/tree/v52/#readme\n- Release notes: https://github.com/sunaku/glove80-keymaps/releases/tag/v52\n- Printable map: https://github.com/sunaku/glove80-keymaps/raw/v52/README/all-layer-diagrams.pdf\n- Documentation: https://sunaku.github.io/moergo-glove80-keyboard.html#layers\n- Discord forum: #glorious-engrammer channel in https://www.moergo.com/discord",
@@ -6487,44 +6487,19 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F1"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F2"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F3"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F4"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F5"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -6575,52 +6550,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F6"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F7"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F8"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F9"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F10"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F11"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -6671,52 +6616,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "Y"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "U"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "I"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "O"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "P"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F12"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -6767,52 +6682,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "H"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "J"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "K"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "L"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SEMI"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SQT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -6887,20 +6772,10 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "ESC"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "UP"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -6911,52 +6786,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "N"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "M"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "COMMA"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "FSLH"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "BSLH"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -7023,68 +6868,28 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LEFT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOWN"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "RIGHT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "MINUS"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LBKT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "RBKT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "EQUAL"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "GRAVE"
-          }
-        ]
+        "value": "&none"
       }
     ],
     [
@@ -7506,44 +7311,19 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F1"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F2"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F3"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F4"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F5"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -7574,52 +7354,22 @@
         "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F6"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F7"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F8"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F9"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F10"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F11"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&none"
@@ -7665,52 +7415,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "Y"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "U"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "I"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "O"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "P"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "F12"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -7761,52 +7481,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "H"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "J"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "K"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "L"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SEMI"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SQT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -7881,20 +7571,10 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "ESC"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "UP"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -7905,52 +7585,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "N"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "M"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "COMMA"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "FSLH"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "BSLH"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8017,68 +7667,28 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LEFT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOWN"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "RIGHT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "MINUS"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LBKT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "RBKT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "EQUAL"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "GRAVE"
-          }
-        ]
+        "value": "&none"
       }
     ],
     [
@@ -8473,36 +8083,16 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8548,52 +8138,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8644,52 +8204,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8740,52 +8270,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8860,20 +8360,10 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8884,52 +8374,22 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8996,20 +8456,10 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -9020,44 +8470,19 @@
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "DOT"
-          }
-        ]
+        "value": "&none"
       }
     ],
     [
