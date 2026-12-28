@@ -116,6 +116,11 @@ $dotfilesConfig = @{
     "source"  = "$env:DOTFILES_PATH\zellij\config.kdl"
     "target" = "$HOME\AppData\Roaming\Zellij\config\config.kdl"
   }
+
+  "Dota2 vscripts" = @{
+    "source"  = "$env:DOTFILES_PATH\games\dota2\vscripts\bro"
+    "target" = "$env:STEAM_GAMES_PATH\dota 2 beta\game\core\scripts\vscripts\bro"
+  }
 }
 
 
