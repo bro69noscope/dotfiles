@@ -1,3 +1,18 @@
+# The paths below are built at load time: an unset var would give a wrong path silently
+
+# -> Vars set by powershell profile:
+if (-not $env:DOTFILES_PATH) {
+  throw "Env var DOTFILES_PATH is not set. Load the PowerShell profile first."
+}
+
+# -> Vars set by registry-env-vars.ps1:
+$registryVars = & "$env:DOTFILES_PATH\windows\env\registry-env-vars.ps1"
+foreach ($name in $registryVars.Keys) {
+  if (-not [Environment]::GetEnvironmentVariable($name)) {
+    throw "Env var $name is not set. Run Set-RegistryEnvVars."
+  }
+}
+
 $dotfilesConfig = @{
 
   "PowerShell profile" = @{
