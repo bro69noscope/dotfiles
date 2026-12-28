@@ -50,7 +50,7 @@
 		}
 		"CourierSelect"
 		{
-			"Key"		"F18"
+			"Key"		"T"
 			"Mode"		"0"
 		}
 		"ScoutSelect"
@@ -59,28 +59,28 @@
 		}
 		"CourierDeliver"
 		{
-			"Key"		"Y"
+			"Key"		"I"
 			"Mode"		"0"
 		}
 		"ControlGroup1"
 		{
-			"Key"		"6"
+			"Key"		"5"
 			"Mode"		"0"
 		}
 		"ControlGroup2"
 		{
 			"Mode"		"0"
-			"Key"		"8"
+			"Key"		"6"
 		}
 		"ControlGroup3"
 		{
 			"Mode"		"0"
-			"Key"		"9"
+			"Key"		"8"
 		}
 		"ControlGroup4"
 		{
 			"Mode"		"0"
-			"Key"		"5"
+			"Key"		"9"
 		}
 		"ControlGroup5"
 		{
@@ -94,21 +94,18 @@
 		}
 		"ControlGroup8"
 		{
-			"Key"		"6"
-			"Modifier"		"ALT"
+			"Key"		"-"
 			"Mode"		"0"
 		}
 		"ControlGroup9"
 		{
-			"Key"		"8"
-			"Modifier"		"ALT"
+			"Key"		"["
 			"Mode"		"0"
 		}
 		"ControlGroup10"
 		{
 			"Mode"		"0"
-			"Key"		"7"
-			"Modifier"		"ALT"
+			"Key"		"="
 		}
 		"ControlGroupCycle"
 		{
@@ -118,20 +115,20 @@
 		"LearnStats"
 		{
 			"Mode"		"0"
-			"Key"		"="
+			"Key"		"O"
 		}
 		"Inventory2"
 		{
 			"Mode"		"0"
+			"Key"		"/"
 		}
 		"Inventory3"
 		{
-			"Key"		"/"
 			"Mode"		"0"
 		}
 		"InventoryTP"
 		{
-			"Key"		"T"
+			"Key"		"V"
 			"Mode"		"0"
 		}
 		"ShopToggle"
@@ -141,13 +138,15 @@
 		}
 		"PurchaseQuickbuy"
 		{
-			"Key"		"U"
+			"Key"		"MWHEELDOWN"
 			"Mode"		"0"
+			"Modifier"		"ALT"
 		}
 		"PurchaseSticky"
 		{
-			"Key"		"N"
+			"Key"		"H"
 			"Mode"		"0"
+			"Modifier"		"ALT"
 		}
 		"Console"
 		{
@@ -217,10 +216,6 @@
 		"SpectatorDropdown_KDA"
 		{
 			"Key"		"q"
-		}
-		"SpectatorDropdown_Lasthits_Denies"
-		{
-			"Key"		"w"
 		}
 		"SpectatorDropdown_Level"
 		{
@@ -452,7 +447,7 @@
 		}
 		"TalentUpgradeAttribute"
 		{
-			"Key"		"7"
+			"Key"		"="
 			"Mode"		"0"
 		}
 		"ChatGlobal"
@@ -497,12 +492,12 @@
 		}
 		"Inventory2AutoCast"
 		{
+			"Key"		"/"
+			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory3AutoCast"
 		{
-			"Key"		"/"
-			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory4AutoCast"
@@ -519,7 +514,7 @@
 		}
 		"InventoryTPAutoCast"
 		{
-			"Key"		"t"
+			"Key"		"v"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
@@ -591,34 +586,34 @@
 		}
 		"Inventory1QuickCast"
 		{
-			"Key"		"S"
+			"Key"		"C"
 			"Mode"		"1"
 		}
 		"Inventory1QuickAutoCast"
 		{
-			"Key"		"s"
+			"Key"		"c"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory2QuickCast"
 		{
-			"Key"		"G"
+			"Key"		"MOUSE4"
 			"Mode"		"1"
 		}
 		"Inventory2QuickAutoCast"
 		{
-			"Key"		"g"
+			"Key"		"MOUSE4"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory3QuickCast"
 		{
-			"Key"		"MOUSE4"
+			"Key"		"D"
 			"Mode"		"1"
 		}
 		"Inventory3QuickAutoCast"
 		{
-			"Key"		"MOUSE4"
+			"Key"		"d"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
@@ -632,34 +627,34 @@
 		}
 		"Inventory4QuickCast"
 		{
-			"Key"		"D"
+			"Key"		"S"
 			"Mode"		"1"
 		}
 		"Inventory4QuickAutoCast"
 		{
-			"Key"		"d"
+			"Key"		"s"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory5QuickCast"
 		{
-			"Key"		"F"
+			"Key"		"G"
 			"Mode"		"1"
 		}
 		"Inventory5QuickAutoCast"
 		{
-			"Key"		"f"
+			"Key"		"g"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"Inventory6QuickCast"
 		{
-			"Key"		"C"
+			"Key"		"F"
 			"Mode"		"1"
 		}
 		"Inventory6QuickAutoCast"
 		{
-			"Key"		"c"
+			"Key"		"f"
 			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
@@ -686,18 +681,16 @@
 		}
 		"SpectatorPause"
 		{
-			"Key"		"DEL"
-			"Modifier"		"None"
+			"Key"		"W"
 			"Mode"		"-1"
 		}
 		"CourierBurst"
 		{
-			"Key"		"F5"
+			"Key"		"U"
 			"Mode"		"-1"
 		}
 		"CourierShield"
 		{
-			"Key"		"O"
 			"Mode"		"-1"
 		}
 		"GrabStashItems"
@@ -723,33 +716,31 @@
 		}
 		"HeroTaunt"
 		{
-			"Key"		"5"
-			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"SelectAlly1"
 		{
-			"Key"		"F20"
+			"Key"		"F6"
 			"Mode"		"-1"
 		}
 		"SelectAlly2"
 		{
-			"Key"		"F21"
+			"Key"		"F7"
 			"Mode"		"-1"
 		}
 		"SelectAlly3"
 		{
-			"Key"		"F22"
+			"Key"		"F8"
 			"Mode"		"-1"
 		}
 		"SelectAlly4"
 		{
-			"Key"		"F23"
+			"Key"		"F9"
 			"Mode"		"-1"
 		}
 		"SelectAlly5"
 		{
-			"Key"		"F24"
+			"Key"		"F10"
 			"Mode"		"-1"
 		}
 		"CameraUp"
@@ -770,22 +761,18 @@
 		}
 		"NeutralItemSelect1"
 		{
-			"Key"		"PGUP"
 			"Mode"		"-1"
 		}
 		"NeutralItemSelect2"
 		{
-			"Key"		"HOME"
 			"Mode"		"-1"
 		}
 		"NeutralItemSelect3"
 		{
-			"Key"		"END"
 			"Mode"		"-1"
 		}
 		"NeutralItemSelect4"
 		{
-			"Key"		"INS"
 			"Mode"		"-1"
 		}
 		"Inventory1"
@@ -820,8 +807,7 @@
 		}
 		"ToggleAutoattack"
 		{
-			"Key"		"H"
-			"Modifier"		"ALT"
+			"Key"		"P"
 			"Mode"		"-1"
 		}
 		"RecentEvent"
@@ -831,7 +817,6 @@
 		}
 		"NeutralItemSelect5"
 		{
-			"Key"		"]"
 			"Mode"		"-1"
 		}
 		"AbilityUltimate"
@@ -840,13 +825,14 @@
 		}
 		"CameraSavedPosition1"
 		{
-			"Key"		"END"
+			"Key"		"5"
+			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"SpectatorCameraSavedPosition1"
 		{
-			"Key"		"END"
-			"Modifier"		"None"
+			"Key"		"5"
+			"Modifier"		"ALT"
 			"Mode"		"-1"
 		}
 		"ControlGroup7"
@@ -872,6 +858,120 @@
 		"SpectatorStatsItem"
 		{
 			"Key"		"F5"
+			"Mode"		"-1"
+		}
+		"ChatVoiceTeam"
+		{
+			"Key"		"MOUSE5"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"ToggleBuybackProtection"
+		{
+			"Mode"		"-1"
+		}
+		"HeroMove"
+		{
+			"Key"		"MWHEELUP"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"HeroPatrol"
+		{
+			"Key"		"]"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition2"
+		{
+			"Key"		"6"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition2"
+		{
+			"Key"		"6"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition3"
+		{
+			"Key"		"8"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition3"
+		{
+			"Key"		"8"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition4"
+		{
+			"Key"		"9"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition4"
+		{
+			"Key"		"9"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition5"
+		{
+			"Key"		"7"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition5"
+		{
+			"Key"		"7"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition6"
+		{
+			"Key"		"-"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition6"
+		{
+			"Key"		"-"
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition10"
+		{
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition10"
+		{
+			"Mode"		"-1"
+		}
+		"CameraSavedPosition7"
+		{
+			"Key"		"["
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"SpectatorCameraSavedPosition7"
+		{
+			"Key"		"["
+			"Modifier"		"ALT"
+			"Mode"		"-1"
+		}
+		"DotaAlt"
+		{
+			"Mode"		"-1"
+		}
+		"ChatWheel"
+		{
+			"Key"		"Y"
+			"Mode"		"-1"
+		}
+		"Inventory6"
+		{
 			"Mode"		"-1"
 		}
 	}
@@ -1493,6 +1593,7 @@
 			"AbilityPrimary2AutoCast"
 			{
 				"Mode"		"0"
+				"ChannelCancel"		"ALT"
 			}
 			"AbilityPrimary3QuickCast"
 			{
@@ -1550,143 +1651,9 @@
 				"Key"		"R"
 				"Mode"		"-1"
 			}
-		}
-		"npc_dota_hero_meepo"
-		{
-			"TalentUpgradeStatLeft"
-			{
-				"Key"		"6"
-				"Mode"		"0"
-			}
-			"TalentUpgradeStatRight"
-			{
-				"Key"		"8"
-				"Mode"		"0"
-			}
-			"TalentUpgradeAttribute"
-			{
-				"Key"		"7"
-				"Mode"		"0"
-			}
-			"NeutralItemSelect1"
-			{
-				"Key"		"1"
-				"Mode"		"-1"
-			}
-			"NeutralItemSelect2"
-			{
-				"Key"		"2"
-				"Mode"		"-1"
-			}
-			"NeutralItemSelect3"
-			{
-				"Key"		"3"
-				"Mode"		"-1"
-			}
-			"NeutralItemSelect4"
-			{
-				"Key"		"4"
-				"Mode"		"-1"
-			}
-			"AbilityPrimary1"
-			{
-				"Key"		"1"
-				"Mode"		"0"
-			}
-			"AbilityPrimary1QuickCast"
-			{
-				"Mode"		"1"
-			}
-			"AbilityPrimary1AutoCastAlternate2"
+			"AbilityPrimary2"
 			{
 				"Mode"		"-1"
-			}
-			"AbilityPrimary1AutoCast"
-			{
-				"Key"		"1"
-				"Modifier"		"ALT"
-				"Mode"		"0"
-				"ChannelCancel"		"ALT"
-			}
-			"AbilityPrimary2QuickCast"
-			{
-				"Key"		"2"
-				"Mode"		"1"
-			}
-			"AbilityPrimary2AutoCastAlternate2"
-			{
-				"Key"		"2"
-				"Modifier"		"ALT"
-				"ChannelCancel"		"ALT"
-				"Mode"		"-1"
-			}
-			"AbilityPrimary2AutoCast"
-			{
-				"Mode"		"0"
-			}
-			"AbilityPrimary3QuickCast"
-			{
-				"Key"		"3"
-				"Mode"		"1"
-			}
-			"AbilityPrimary3AutoCastAlternate2"
-			{
-				"Key"		"3"
-				"Modifier"		"ALT"
-				"ChannelCancel"		"ALT"
-				"Mode"		"-1"
-			}
-			"AbilityPrimary3AutoCast"
-			{
-				"Mode"		"0"
-			}
-			"AbilitySecondary1QuickCast"
-			{
-				"Key"		"E"
-				"Mode"		"1"
-			}
-			"AbilitySecondary1AutoCastAlternate2"
-			{
-				"Key"		"e"
-				"Modifier"		"ALT"
-				"ChannelCancel"		"ALT"
-				"Mode"		"-1"
-			}
-			"AbilitySecondary1AutoCast"
-			{
-				"Mode"		"0"
-			}
-			"AbilitySecondary2QuickCast"
-			{
-				"Key"		"R"
-				"Mode"		"1"
-			}
-			"AbilitySecondary2AutoCastAlternate2"
-			{
-				"Key"		"r"
-				"Modifier"		"ALT"
-				"ChannelCancel"		"ALT"
-				"Mode"		"-1"
-			}
-			"AbilitySecondary2AutoCast"
-			{
-				"Mode"		"0"
-			}
-			"AbilityUltimateQuickCast"
-			{
-				"Key"		"4"
-				"Mode"		"1"
-			}
-			"AbilityUltimateAutoCastAlternate2"
-			{
-				"Key"		"4"
-				"Modifier"		"ALT"
-				"ChannelCancel"		"ALT"
-				"Mode"		"-1"
-			}
-			"AbilityUltimateAutoCast"
-			{
-				"Mode"		"0"
 			}
 		}
 		"npc_dota_hero_arc_warden"
@@ -1774,6 +1741,8 @@
 			{
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
+				"Key"		"r"
+				"Modifier"		"ALT"
 			}
 			"AbilitySecondary1QuickCast"
 			{
@@ -1806,6 +1775,11 @@
 			"AbilityUltimateAutoCast"
 			{
 				"Mode"		"0"
+			}
+			"AbilityPrimary3"
+			{
+				"Key"		"R"
+				"Mode"		"-1"
 			}
 		}
 		"npc_dota_hero_kunkka"
@@ -2562,17 +2536,20 @@
 			"AbilityPrimary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"2"
 			}
 			"AbilityPrimary2AutoCastAlternate2"
 			{
 				"ChannelCancel"		"ALT"
+				"Key"		"2"
+				"Modifier"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary2AutoCast"
 			{
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
-				"Key"		"2"
+				"Key"		"r"
 				"Modifier"		"ALT"
 			}
 			"AbilityPrimary3QuickCast"
@@ -2625,7 +2602,7 @@
 			}
 			"AbilityPrimary2"
 			{
-				"Key"		"2"
+				"Key"		"R"
 				"Mode"		"-1"
 			}
 		}
@@ -5293,40 +5270,48 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
+				"Key"		"E"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
+				"Key"		"e"
 				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
 			"AbilityPrimary2"
 			{
-				"Key"		"2"
+				"Key"		"R"
 				"Mode"		"0"
 			}
 			"AbilityPrimary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"2"
 			}
 			"AbilityPrimary2AutoCastAlternate2"
 			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary2AutoCast"
 			{
-				"Key"		"2"
+				"Key"		"r"
 				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
@@ -5349,13 +5334,10 @@
 			}
 			"AbilitySecondary1QuickCast"
 			{
-				"Key"		"E"
 				"Mode"		"1"
 			}
 			"AbilitySecondary1AutoCastAlternate2"
 			{
-				"Key"		"e"
-				"Modifier"		"ALT"
 				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
@@ -5365,13 +5347,10 @@
 			}
 			"AbilitySecondary2QuickCast"
 			{
-				"Key"		"R"
 				"Mode"		"1"
 			}
 			"AbilitySecondary2AutoCastAlternate2"
 			{
-				"Key"		"r"
-				"Modifier"		"ALT"
 				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
@@ -6207,6 +6186,27 @@
 			"AbilityUltimateAutoCast"
 			{
 				"Mode"		"0"
+			}
+			"AbilitySecondary1QuickCast"
+			{
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCastAlternate2"
+			{
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1"
+			{
+				"Key"		"E"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCast"
+			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
 			}
 		}
 		"npc_dota_hero_winter_wyvern"
@@ -7357,8 +7357,8 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
 				"Mode"		"0"
+				"Key"		"1"
 			}
 			"AbilityPrimary1QuickCast"
 			{
@@ -7366,14 +7366,15 @@
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
+				"Key"		"1"
+				"Modifier"		"ALT"
 			}
 			"AbilityPrimary2QuickCast"
 			{
@@ -7499,21 +7500,22 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -7721,21 +7723,22 @@
 			}
 			"AbilityUltimate"
 			{
-				"Key"		"4"
 				"Mode"		"0"
 			}
 			"AbilityUltimateQuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"4"
 			}
 			"AbilityUltimateAutoCastAlternate2"
 			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityUltimateAutoCast"
 			{
-				"Key"		"4"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -8071,41 +8074,43 @@
 			}
 			"AbilityPrimary2"
 			{
-				"Key"		"2"
 				"Mode"		"0"
 			}
 			"AbilityPrimary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"2"
 			}
 			"AbilityPrimary2AutoCastAlternate2"
 			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary2AutoCast"
 			{
-				"Key"		"2"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
 			"AbilityPrimary3"
 			{
-				"Key"		"3"
 				"Mode"		"0"
 			}
 			"AbilityPrimary3QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"3"
 			}
 			"AbilityPrimary3AutoCastAlternate2"
 			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary3AutoCast"
 			{
-				"Key"		"3"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -8781,21 +8786,22 @@
 			}
 			"AbilityPrimary3"
 			{
-				"Key"		"3"
 				"Mode"		"0"
 			}
 			"AbilityPrimary3QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"3"
 			}
 			"AbilityPrimary3AutoCastAlternate2"
 			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary3AutoCast"
 			{
-				"Key"		"3"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -10010,16 +10016,14 @@
 			"AbilityPrimary3AutoCast"
 			{
 				"Mode"		"0"
+				"ChannelCancel"		"ALT"
 			}
 			"AbilitySecondary1QuickCast"
 			{
-				"Key"		"E"
 				"Mode"		"1"
 			}
 			"AbilitySecondary1AutoCastAlternate2"
 			{
-				"Key"		"e"
-				"Modifier"		"ALT"
 				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
@@ -10058,6 +10062,10 @@
 			"AbilityUltimateAutoCast"
 			{
 				"Mode"		"0"
+			}
+			"AbilityPrimary3"
+			{
+				"Mode"		"-1"
 			}
 		}
 		"npc_dota_hero_wisp"
@@ -10237,20 +10245,24 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
+				"Key"		"E"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
+				"Key"		"e"
 				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
@@ -10289,13 +10301,10 @@
 			}
 			"AbilitySecondary1QuickCast"
 			{
-				"Key"		"E"
 				"Mode"		"1"
 			}
 			"AbilitySecondary1AutoCastAlternate2"
 			{
-				"Key"		"e"
-				"Modifier"		"ALT"
 				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
@@ -10923,21 +10932,22 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -11215,21 +11225,22 @@
 			}
 			"AbilityPrimary2"
 			{
-				"Key"		"2"
 				"Mode"		"0"
 			}
 			"AbilityPrimary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"2"
 			}
 			"AbilityPrimary2AutoCastAlternate2"
 			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary2AutoCast"
 			{
-				"Key"		"2"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -11385,41 +11396,43 @@
 			}
 			"AbilitySecondary1"
 			{
-				"Key"		"E"
 				"Mode"		"0"
 			}
 			"AbilitySecondary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"E"
 			}
 			"AbilitySecondary1AutoCastAlternate2"
 			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilitySecondary1AutoCast"
 			{
-				"Key"		"e"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
 			"AbilitySecondary2"
 			{
-				"Key"		"R"
 				"Mode"		"0"
 			}
 			"AbilitySecondary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"R"
 			}
 			"AbilitySecondary2AutoCastAlternate2"
 			{
+				"Key"		"r"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilitySecondary2AutoCast"
 			{
-				"Key"		"r"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -11559,21 +11572,22 @@
 			}
 			"AbilityUltimate"
 			{
-				"Key"		"4"
 				"Mode"		"0"
 			}
 			"AbilityUltimateQuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"4"
 			}
 			"AbilityUltimateAutoCastAlternate2"
 			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityUltimateAutoCast"
 			{
-				"Key"		"4"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -12153,21 +12167,22 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -12291,41 +12306,43 @@
 			}
 			"AbilityPrimary1"
 			{
-				"Key"		"1"
 				"Mode"		"0"
 			}
 			"AbilityPrimary1QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"1"
 			}
 			"AbilityPrimary1AutoCastAlternate2"
 			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary1AutoCast"
 			{
-				"Key"		"1"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
 			"AbilityPrimary2"
 			{
-				"Key"		"2"
 				"Mode"		"0"
 			}
 			"AbilityPrimary2QuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"2"
 			}
 			"AbilityPrimary2AutoCastAlternate2"
 			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityPrimary2AutoCast"
 			{
-				"Key"		"2"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -12379,21 +12396,22 @@
 			}
 			"AbilityUltimate"
 			{
-				"Key"		"4"
 				"Mode"		"0"
 			}
 			"AbilityUltimateQuickCast"
 			{
 				"Mode"		"1"
+				"Key"		"4"
 			}
 			"AbilityUltimateAutoCastAlternate2"
 			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
 				"Mode"		"-1"
 			}
 			"AbilityUltimateAutoCast"
 			{
-				"Key"		"4"
-				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
 			}
@@ -12631,7 +12649,7 @@
 			}
 			"AbilitySecondary1"
 			{
-				"Key"		"F"
+				"Key"		"4"
 				"Mode"		"0"
 			}
 			"AbilitySecondary1QuickCast"
@@ -12644,7 +12662,7 @@
 			}
 			"AbilitySecondary1AutoCast"
 			{
-				"Key"		"f"
+				"Key"		"4"
 				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
@@ -12671,7 +12689,7 @@
 			}
 			"AbilityUltimate"
 			{
-				"Key"		"C"
+				"Key"		"R"
 				"Mode"		"0"
 			}
 			"AbilityUltimateQuickCast"
@@ -12684,7 +12702,7 @@
 			}
 			"AbilityUltimateAutoCast"
 			{
-				"Key"		"c"
+				"Key"		"r"
 				"Modifier"		"ALT"
 				"Mode"		"0"
 				"ChannelCancel"		"ALT"
@@ -12826,6 +12844,575 @@
 			{
 				"Key"		"2"
 				"Mode"		"-1"
+			}
+		}
+		"npc_dota_hero_lone_druid"
+		{
+			"AbilityUltimate"
+			{
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatLeft"
+			{
+				"Key"		"6"
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatRight"
+			{
+				"Key"		"8"
+				"Mode"		"0"
+			}
+			"TalentUpgradeAttribute"
+			{
+				"Key"		"7"
+				"Mode"		"0"
+			}
+			"NeutralItemSelect1"
+			{
+				"Key"		"PGUP"
+				"Mode"		"-1"
+			}
+			"NeutralItemSelect2"
+			{
+				"Key"		"HOME"
+				"Mode"		"-1"
+			}
+			"NeutralItemSelect3"
+			{
+				"Key"		"END"
+				"Mode"		"-1"
+			}
+			"NeutralItemSelect4"
+			{
+				"Key"		"INS"
+				"Mode"		"-1"
+			}
+			"NeutralItemSelect5"
+			{
+				"Key"		"]"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary1QuickCast"
+			{
+				"Mode"		"1"
+			}
+			"AbilityPrimary2QuickCast"
+			{
+				"Key"		"2"
+				"Mode"		"1"
+			}
+			"AbilityPrimary3QuickCast"
+			{
+				"Key"		"3"
+				"Mode"		"1"
+			}
+			"AbilitySecondary1QuickCast"
+			{
+				"Key"		"E"
+				"Mode"		"1"
+			}
+			"AbilitySecondary2QuickCast"
+			{
+				"Key"		"R"
+				"Mode"		"1"
+			}
+			"AbilityUltimateQuickCast"
+			{
+				"Key"		"4"
+				"Mode"		"1"
+			}
+			"AbilityPrimary1AutoCastAlternate2"
+			{
+				"Mode"		"-1"
+			}
+			"AbilityPrimary2AutoCastAlternate2"
+			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary3AutoCastAlternate2"
+			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCastAlternate2"
+			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary2AutoCastAlternate2"
+			{
+				"Key"		"r"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityUltimateAutoCastAlternate2"
+			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary1AutoCast"
+			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"Mode"		"0"
+				"ChannelCancel"		"ALT"
+			}
+			"AbilityPrimary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary3AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary1AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityUltimateAutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1"
+			{
+				"Key"		"1"
+				"Mode"		"-1"
+			}
+		}
+		"npc_dota_hero_bex"
+		{
+			"AbilityUltimate"
+			{
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatLeft"
+			{
+				"Key"		"6"
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatRight"
+			{
+				"Key"		"8"
+				"Mode"		"0"
+			}
+			"TalentUpgradeAttribute"
+			{
+				"Key"		"-"
+				"Mode"		"0"
+			}
+			"NeutralItemSelect1"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect2"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect3"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect4"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect5"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1QuickCast"
+			{
+				"Mode"		"1"
+			}
+			"AbilityPrimary2QuickCast"
+			{
+				"Key"		"2"
+				"Mode"		"1"
+			}
+			"AbilityPrimary3QuickCast"
+			{
+				"Key"		"3"
+				"Mode"		"1"
+			}
+			"AbilitySecondary1QuickCast"
+			{
+				"Key"		"E"
+				"Mode"		"1"
+			}
+			"AbilitySecondary2QuickCast"
+			{
+				"Key"		"R"
+				"Mode"		"1"
+			}
+			"AbilityUltimateQuickCast"
+			{
+				"Key"		"4"
+				"Mode"		"1"
+			}
+			"AbilityPrimary1AutoCastAlternate2"
+			{
+				"Mode"		"-1"
+			}
+			"AbilityPrimary2AutoCastAlternate2"
+			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary3AutoCastAlternate2"
+			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCastAlternate2"
+			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary2AutoCastAlternate2"
+			{
+				"Key"		"r"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityUltimateAutoCastAlternate2"
+			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary1AutoCast"
+			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"Mode"		"0"
+				"ChannelCancel"		"ALT"
+			}
+			"AbilityPrimary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary3AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary1AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityUltimateAutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1"
+			{
+				"Key"		"1"
+				"Mode"		"-1"
+			}
+		}
+		"npc_dota_hero_meepo"
+		{
+			"AbilityUltimate"
+			{
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatLeft"
+			{
+				"Key"		"6"
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatRight"
+			{
+				"Key"		"8"
+				"Mode"		"0"
+			}
+			"TalentUpgradeAttribute"
+			{
+				"Key"		"-"
+				"Mode"		"0"
+			}
+			"NeutralItemSelect1"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect2"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect3"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect4"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect5"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1QuickCast"
+			{
+				"Mode"		"1"
+			}
+			"AbilityPrimary2QuickCast"
+			{
+				"Key"		"2"
+				"Mode"		"1"
+			}
+			"AbilityPrimary3QuickCast"
+			{
+				"Key"		"3"
+				"Mode"		"1"
+			}
+			"AbilitySecondary1QuickCast"
+			{
+				"Key"		"E"
+				"Mode"		"1"
+			}
+			"AbilitySecondary2QuickCast"
+			{
+				"Key"		"R"
+				"Mode"		"1"
+			}
+			"AbilityUltimateQuickCast"
+			{
+				"Key"		"4"
+				"Mode"		"1"
+			}
+			"AbilityPrimary1AutoCastAlternate2"
+			{
+				"Mode"		"-1"
+			}
+			"AbilityPrimary2AutoCastAlternate2"
+			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary3AutoCastAlternate2"
+			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCastAlternate2"
+			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary2AutoCastAlternate2"
+			{
+				"Key"		"r"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityUltimateAutoCastAlternate2"
+			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary1AutoCast"
+			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"Mode"		"0"
+				"ChannelCancel"		"ALT"
+			}
+			"AbilityPrimary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary3AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary1AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityUltimateAutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1"
+			{
+				"Key"		"1"
+				"Mode"		"-1"
+			}
+		}
+		"npc_dota_hero_skeleton_king"
+		{
+			"AbilityUltimate"
+			{
+				"Key"		"4"
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatLeft"
+			{
+				"Key"		"6"
+				"Mode"		"0"
+			}
+			"TalentUpgradeStatRight"
+			{
+				"Key"		"8"
+				"Mode"		"0"
+			}
+			"TalentUpgradeAttribute"
+			{
+				"Key"		"="
+				"Mode"		"0"
+			}
+			"NeutralItemSelect1"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect2"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect3"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect4"
+			{
+				"Mode"		"0"
+			}
+			"NeutralItemSelect5"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary1QuickCast"
+			{
+				"Key"		"1"
+				"Mode"		"1"
+			}
+			"AbilityPrimary2QuickCast"
+			{
+				"Key"		"2"
+				"Mode"		"1"
+			}
+			"AbilityPrimary3QuickCast"
+			{
+				"Key"		"3"
+				"Mode"		"1"
+			}
+			"AbilitySecondary1QuickCast"
+			{
+				"Key"		"E"
+				"Mode"		"1"
+			}
+			"AbilitySecondary2QuickCast"
+			{
+				"Key"		"R"
+				"Mode"		"1"
+			}
+			"AbilityUltimateQuickCast"
+			{
+				"Mode"		"1"
+			}
+			"AbilityPrimary1AutoCastAlternate2"
+			{
+				"Key"		"1"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary2AutoCastAlternate2"
+			{
+				"Key"		"2"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityPrimary3AutoCastAlternate2"
+			{
+				"Key"		"3"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary1AutoCastAlternate2"
+			{
+				"Key"		"e"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilitySecondary2AutoCastAlternate2"
+			{
+				"Key"		"r"
+				"Modifier"		"ALT"
+				"ChannelCancel"		"ALT"
+				"Mode"		"-1"
+			}
+			"AbilityUltimateAutoCastAlternate2"
+			{
+				"Mode"		"-1"
+			}
+			"AbilityPrimary1AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityPrimary3AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary1AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilitySecondary2AutoCast"
+			{
+				"Mode"		"0"
+			}
+			"AbilityUltimateAutoCast"
+			{
+				"Key"		"4"
+				"Modifier"		"ALT"
+				"Mode"		"0"
+				"ChannelCancel"		"ALT"
 			}
 		}
 	}
@@ -13178,7 +13765,7 @@
 		}
 		"item_fallen_sky"
 		{
-			"Mode"		"0"
+			"Mode"		"1"
 		}
 		"item_minotaur_horn"
 		{
@@ -13253,6 +13840,34 @@
 			"Mode"		"1"
 		}
 		"item_stonefeather_satchel"
+		{
+			"Mode"		"1"
+		}
+		"item_bloodslinger"
+		{
+			"Mode"		"1"
+		}
+		"item_caduceus"
+		{
+			"Mode"		"1"
+		}
+		"item_starforge"
+		{
+			"Mode"		"0"
+		}
+		"item_skypiercer"
+		{
+			"Mode"		"1"
+		}
+		"item_flicker"
+		{
+			"Mode"		"1"
+		}
+		"item_brick"
+		{
+			"Mode"		"1"
+		}
+		"item_red_ledger"
 		{
 			"Mode"		"1"
 		}
