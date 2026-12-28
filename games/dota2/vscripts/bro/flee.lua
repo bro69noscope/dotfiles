@@ -1,3 +1,6 @@
+require("bro/last")
+LastScript = "bro/flee"
+
 FleeOn = not FleeOn
 
 if not FleeOn then

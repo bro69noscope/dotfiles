@@ -136,6 +136,11 @@ $dotfilesConfig = @{
     "source"  = "$env:DOTFILES_PATH\games\dota2\vscripts\bro"
     "target" = "$env:STEAM_GAMES_PATH\dota 2 beta\game\core\scripts\vscripts\bro"
   }
+
+  "Dota2 autoexec" = @{
+    "source"  = "$env:DOTFILES_PATH\games\dota2\cfg\autoexec.cfg"
+    "target" = "$env:STEAM_GAMES_PATH\dota 2 beta\game\dota\cfg\autoexec.cfg"
+  }
 }
 
 
