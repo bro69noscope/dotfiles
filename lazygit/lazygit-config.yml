@@ -45,7 +45,7 @@ git:
 #   editPreset: nvim-remote
 keybinding:
   universal:
-    quit: "<a-q>"
+    quit: ["<a-q>", <ctrl+c>]
     quitWithoutChangingDirectory: "q"
   commits:
     moveDownCommit: "<a-j>"
