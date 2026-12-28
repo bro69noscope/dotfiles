@@ -1,5 +1,3 @@
-require("bro/last")
-
 -- bro_pos: print the name and position of every hero
 BroCommand("pos", function()
   local units = FindUnitsInRadius(

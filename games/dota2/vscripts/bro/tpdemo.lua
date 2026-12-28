@@ -1,5 +1,3 @@
-require("bro/last")
-
 -- Server Lua cannot read the selection: keep the first unit of player 0's last order
 GameRules:GetGameModeEntity():SetExecuteOrderFilter(function(_, order)
   if order.issuer_player_id_const == 0 and order.units["0"] then

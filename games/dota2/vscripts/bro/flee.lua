@@ -1,5 +1,3 @@
-require("bro/last")
-
 -- bro_flee [ms] [radius]: the closest enemy hero flees from my hero. Run again to stop.
 BroCommand("flee", function(ms, radius)
   local mode = GameRules:GetGameModeEntity()
