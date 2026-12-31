@@ -14,5 +14,5 @@ BroCommand("tpdemo", function()
   end
 
   FindClearSpaceForUnit(TpUnit, Vector(-2112, 1344, 128), true)
-  TpUnit:Stop()
+  TpUnit:Hold()
 end, "bro_tpdemo: move the last ordered unit to the demo spot")
