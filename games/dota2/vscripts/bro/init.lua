@@ -13,7 +13,7 @@ function BroCommand(name, fn, help)
   end
 end
 
-for _, name in ipairs({ "flee", "tpdemo", "pos" }) do
+for _, name in ipairs({ "flee", "tpdemo", "pos", "fast" }) do
   package.loaded["bro/" .. name] = nil
   require("bro/" .. name)
 end
